@@ -166,5 +166,5 @@ def main():
             print("Invalid choice. Please select an option from 0 to 9.")
 
 
-if  _name_ == "_main_":
+if  __name__ == "__main__":
     main()
